@@ -62,7 +62,9 @@ Alongside the research on cuisine, I am also practising 'evocative film' and 'ev
 
 2023. "The Pursuit of the Local by the Global in Peruvian Contemporary Cuisine." International Workshop: Food as a Window to the Past: Africa, Asia and the Pacific, Tokyo University of Foreign Studies.
 
-### Book Review
+### Book Reviews
+
+2021. "Akinori Kubo, *'Katei ryōri' to iu senjō: Kurashi wa dezain dekiru ka?* [The Battlefield of 'Home Cooking': Can Everyday Life Be Designed?]." *Japanese Journal of Cultural Anthropology* 85(4): 764–767. \[Originally written in Japanese.\]
 
 2017. "Tim Ingold, *Making: Anthropology, Archeology, Art and Architecture*, 2013." *Journal of Cultural Anthropology (Bunkajinruigaku Kenkyu)* 17: 108–109.
 

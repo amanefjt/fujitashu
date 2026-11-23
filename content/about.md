@@ -66,6 +66,8 @@ type: page
 
 <div style="padding-left: 1.5em;">
 
+2026「ぽいぽいつくねと蝉と蟻（現代料理の人類学者のおゆうぎ 第8回）」『RiCE』(2026年11月号): 133.
+
 2026「きゅうり（現代料理の人類学者のおゆうぎ 第7回）」『RiCE』(2026年9月号): 125.
 
 2026「餃子からうどんへ（現代料理の人類学者のおゆうぎ 第6回）」『RiCE』(2026年7月号): 125.
@@ -84,9 +86,9 @@ type: page
 
 2025　[「あるはずのない山、なくなった山、あるかもしれない山。「（株）津田土木建設 会社説明会」（秋田市・BIYONG POINT）レビュー（評：藤田周）」](https://www.tokyoartbeat.com/articles/-/hiroto-tsuda-review-202505)『Tokyo Art Beat』
 
-2025「料理や養殖は自然と文化の絡まりあいなのか——《Feasting Wild》を料理として食べ、鮭にならない」十和田市現代美術館『「野良になる」図録』pp. 130-135.
-
 2025「現代料理の人類学者の自炊でない自炊」『ユリイカ』2025年3月号（特集＝自炊）: 135-139.
+
+2024「料理や養殖は自然と文化の絡まりあいなのか——《Feasting Wild》を料理として食べ、鮭にならない」十和田市現代美術館『「野良になる」図録』pp. 130-135.
 
 2024「御菓子丸、存在しないものを象る和菓子」杉山早陽子『御菓子丸の菓子』pp. 154-161.
 
@@ -144,9 +146,13 @@ type: page
 
 ## 講演や対談
 
+2026.11　（永田康祐とともに登壇）[「Fire in Water 永田康祐映像作品集」上映後トーク](https://aggie-films.jp/fiw/)、於・シネ・ヌーヴォ（大阪）
+
+2026.10　（新田理恵とともに登壇、進行：猪子大地）「人それぞれのととのう」『ととのう』展 関連トークイベント、於・無印良品グランフロント大阪
+
 2025年6月　（北嶋竜樹氏とともに登壇）[「1day マルシェ&トーク「ハレとケ」Talk #3「料理と文化へのまなざし」」](https://www.idee-lifeinart.com/exhibition/oas2025/marche/index.html)IDÉE Life in Art "OSAKA ARTSCAPES 2025"、於・グランフロント大阪
 
-2025.2　（下川哲とともに登壇）「第8回総括：食をめぐる価値循環の再構築に向けて」[FoodScopes: 人文・社会科学の視点から、新たな『食の価値循環』を探求するプログラム](https://desilo.substack.com/p/foodscopes)、於・Gastronomy Innovation Campus Tokyo
+2025.3　（下川哲とともに登壇）「第8回総括：食をめぐる価値循環の再構築に向けて」[FoodScopes: 人文・社会科学の視点から、新たな『食の価値循環』を探求するプログラム](https://desilo.substack.com/p/foodscopes)、於・Gastronomy Innovation Campus Tokyo
 
 2025.2　「ローカルな料理はどのように作られるのか——ペルーの現代料理レストランの人類学から（第5回食と「都市・ローカル（地域）」──私たちはどんな場所で、何を食べてきたのか？）」[FoodScopes: 人文・社会科学の視点から、新たな『食の価値循環』を探求するプログラム](https://desilo.substack.com/p/foodscopes)、於・Gastronomy Innovation Campus Tokyo
 
