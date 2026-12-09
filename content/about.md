@@ -10,6 +10,8 @@ type: page
 
 学術的な活動については [Researchmap](https://researchmap.jp/shu-fujita) や [立命館大学 研究者学術情報データベース](https://research-db.ritsumei.ac.jp/rithp/k03/resid/S003092) をご覧ください。
 
+**立命館大学 文学部 文化芸術専攻の学生の方へ：** 藤田ゼミの選択にかんする資料は[こちら](https://ritsumei365-my.sharepoint.com/:f:/g/personal/fujita-s_fc_ritsumei_ac_jp/IgAzlFxk4QEcQrq81dvlnWQtAbpxOloKan03ufj0WLaQ3jI)にあります（立命館の学内アカウントで開けます）。
+
 ---
 
 ## 所属
